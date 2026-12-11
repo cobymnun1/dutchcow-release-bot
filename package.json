@@ -1,0 +1,13 @@
+{
+  "name": "dutchcow-release-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Releases unfilled Dutch CoW escrows and collects the caller tip",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
